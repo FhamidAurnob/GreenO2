@@ -1,4 +1,18 @@
-# GreenO2 🌿
+<div align="center">
+
+# 🌿 GreenO2
+
+**Track green trips with GPS, see the CO₂ you saved, and earn rewards for it.**
+
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
+![GPS](https://img.shields.io/badge/Fused%20Location-GPS%20tracking-3DDC84?style=flat-square&logo=googlemaps&logoColor=white)
+![Foreground service](https://img.shields.io/badge/Foreground%20service-screen--off%20tracking-34A853?style=flat-square&logo=android&logoColor=white)
+![Gamification](https://img.shields.io/badge/Gamification-points%20%C2%B7%20levels%20%C2%B7%20challenges-F59E0B?style=flat-square)
+![Unit tests](https://img.shields.io/badge/Unit%20tests-JUnit-25A162?style=flat-square&logo=junit5&logoColor=white)
+![minSdk](https://img.shields.io/badge/minSdk-26-3DDC84?style=flat-square&logo=android&logoColor=white)
+
+</div>
 
 An Android app that tracks low-carbon trips (walking, cycling, e-bikes, e-scooters, bus, train) with GPS, calculates the CO₂ you saved compared with driving, and rewards you with credits you can spend in an in-app mart.
 
@@ -105,3 +119,7 @@ Unit tests (calculator, anti-cheat, distance filter, password hashing):
 - Community challenges (e.g. "campus bike week").
 - Partner-verified vouchers and carbon-offset marketplace.
 - Change the `applicationId` from `com.example.greeno2` before publishing to Google Play (Play rejects `com.example`).
+
+## 👤 Maintainer
+
+**Fhamid Mottaki Aurnob** · [Portfolio](https://fhamid.netlify.app) · [LinkedIn](https://www.linkedin.com/in/fhamid-aurnob-115a8915a) · [GitHub](https://github.com/FhamidAurnob)
